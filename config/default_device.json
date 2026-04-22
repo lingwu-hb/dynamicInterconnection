@@ -1,0 +1,31 @@
+{
+  "devices" : [
+    {
+      "name": "dev-a",
+      "type": "local",
+      "size": 107374182400,
+      "path": "/dev/nvme0n1"
+    },
+    {
+      "name": "dev-b",
+      "type": "nof",
+      "size": 107374182400,
+      "path": "/dev/nvme1n1",
+      "addr": "trtype:rdma adrfam:IPv4 traddr:10.10.10.4 trsvcid:4420 subnqn:nqn.2024-12.io.spdk:0"
+    },
+    {
+      "name": "dev-c",
+      "type": "local",
+      "size": 107374182400,
+      "path": "/dev/sda"
+    },
+    {
+      "name": "dev-d",
+      "type": "rpc",
+      "size": 107374182400,
+      "path": "/dev/sdc",
+      "addr": "10.10.10.4:50051",
+      "use_rdma": true
+    }
+  ]
+}

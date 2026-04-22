@@ -1,0 +1,276 @@
+#include "nof_device.h"
+#include <fcntl.h>
+#include <unistd.h>
+#include <sys/ioctl.h>
+#include <linux/nvme_ioctl.h>
+#include <linux/nvme.h>
+#include <cstring>
+#include <iostream>
+#include <fstream>
+#include <vector>
+
+
+NoFDevice::NoFDevice(const SingleDeviceConfig& config)
+    : Device(config), fabrics_fd(-1) {}
+
+NoFDevice::~NoFDevice() {
+  close();
+}
+
+std::string NoFDevice::get_hostnqn() {
+  // 首先尝试从配置文件读取
+  if (!device_config.hostnqn.empty()) {
+    return device_config.hostnqn;
+  }
+
+  // 如果配置文件中没有，尝试从系统文件读取
+  const char* hostnqn_path = "/etc/nvme/hostnqn";
+  std::ifstream file(hostnqn_path);
+  if (file.is_open()) {
+    std::string hostnqn;
+    std::getline(file, hostnqn);
+    if (!hostnqn.empty()) {
+      return hostnqn;
+    }
+  }
+
+  // 如果都读取失败，生成一个默认的 hostnqn
+  // 格式: nqn.2014-08.org.nvmexpress:uuid:<uuid>
+  std::string default_hostnqn = "nqn.2025-05.org.nvmexpress:uuid:";
+  default_hostnqn += "00000000-0000-0000-0000-000000000000";  // 这里可以替换为实际的 UUID
+  
+  std::cerr << "Warning: Using default hostnqn: " << default_hostnqn << std::endl;
+  return default_hostnqn;
+}
+
+bool NoFDevice::discover_targets(const std::string& traddr, 
+                               const std::string& trsvcid,
+                               const std::string& transport_type,
+                               std::vector<DiscoveredTarget>& targets) {
+  int fabrics_fd = ::open("/dev/nvme-fabrics", O_RDWR);
+  if (fabrics_fd < 0) {
+    perror("open /dev/nvme-fabrics failed");
+    return false;
+  }
+
+  struct nvme_discovery_log_page log;
+  struct nvme_admin_cmd cmd = {};
+  
+  // 设置发现命令
+  cmd.opcode = NVME_ADMIN_GET_LOG_PAGE;
+  cmd.nsid = NVME_NSID_ALL;
+  cmd.addr = (__u64)(uintptr_t)&log;
+  cmd.data_len = sizeof(log);
+  cmd.cdw10 = NVME_LOG_DISCOVERY_SUPPORTED_LOGPAGES;
+  cmd.cdw11 = 0;
+
+  // 发送发现命令
+  if (ioctl(fabrics_fd, NVME_IOCTL_ADMIN_CMD, &cmd) < 0) {
+    perror("discovery command failed");
+    close(fabrics_fd);
+    return false;
+  }
+
+  // 解析发现结果
+  for (int i = 0; i < log.numrec; i++) {
+    DiscoveredTarget target;
+    target.traddr = traddr;
+    target.trsvcid = trsvcid;
+    target.subsysnqn = std::string((char*)log.entries[i].subsysnqn, 
+                                  sizeof(log.entries[i].subsysnqn));
+    target.transport = transport_type;  // 使用传入的传输类型
+
+    // 验证 NQN 格式
+    if (target.subsysnqn.find("nqn.") == 0) {
+      targets.push_back(target);
+    }
+  }
+
+  close(fabrics_fd);
+  return true;
+}
+
+bool NoFDevice::connect_to_target() {
+  // 验证必要参数
+  if (device_config.traddr.empty() || device_config.trsvcid.empty()) {
+    std::cerr << "Missing required connection parameters (traddr or trsvcid)" << std::endl;
+    return false;
+  }
+
+  // 验证传输类型
+  if (device_config.transport_type != "tcp" && device_config.transport_type != "rdma") {
+    std::cerr << "Invalid transport type: " << device_config.transport_type 
+              << ", must be 'tcp' or 'rdma'" << std::endl;
+    return false;
+  }
+
+  // 如果 subsysnqn 为空，尝试发现目标
+  if (device_config.subsysnqn.empty()) {
+    std::vector<DiscoveredTarget> targets;
+    if (!discover_targets(device_config.traddr, device_config.trsvcid, 
+                         device_config.transport_type, targets)) {
+      std::cerr << "Failed to discover targets" << std::endl;
+      return false;
+    }
+    
+    if (targets.empty()) {
+      std::cerr << "No targets discovered" << std::endl;
+      return false;
+    }
+    
+    // 使用第一个发现的目标
+    device_config.subsysnqn = targets[0].subsysnqn;
+    std::cout << "Discovered target NQN: " << device_config.subsysnqn << std::endl;
+  }
+
+  // 打开 fabrics 设备
+  fabrics_fd = ::open("/dev/nvme-fabrics", O_RDWR);
+  if (fabrics_fd < 0) {
+    perror("open /dev/nvme-fabrics failed");
+    return false;
+  }
+
+  struct nvme_connect_args args = {};
+  memset(&args, 0, sizeof(args));
+  
+  // 根据字符串设置传输类型
+  args.trtype = (device_config.transport_type == "rdma") ? 
+                NVME_TRANSPORT_RDMA : NVME_TRANSPORT_TCP;
+  args.adrfam = NVME_ADRFAM_INET;
+  
+  strncpy(args.traddr, device_config.traddr.c_str(), sizeof(args.traddr) - 1);
+  strncpy(args.trsvcid, device_config.trsvcid.c_str(), sizeof(args.trsvcid) - 1);
+  strncpy(args.subsysnqn, device_config.subsysnqn.c_str(), sizeof(args.subsysnqn) - 1);
+  
+  std::string hostnqn = get_hostnqn();
+  strncpy(args.hostnqn, hostnqn.c_str(), sizeof(args.hostnqn) - 1);
+  
+  // 根据传输类型设置队列大小
+  args.queue_size = (device_config.transport_type == "rdma") ? 256 : 128;
+
+  if (ioctl(fabrics_fd, NVME_IOCTL_CONNECT, &args) < 0) {
+    perror("ioctl NVME_IOCTL_CONNECT failed");
+    return false;
+  }
+
+  nvme_device_path = std::string("/dev/") + args.device;
+  std::cout << "[+] Connected to remote NVMe-oF target using " 
+            << device_config.transport_type << ": " << nvme_device_path << std::endl;
+  return true;
+}
+
+bool NoFDevice::open() {
+  if (!connect_to_target()) {
+    return false;
+  }
+
+  fd = ::open(nvme_device_path.c_str(), O_RDWR | O_DIRECT);
+  if (fd < 0) {
+    perror(("Failed to open NVMe device: " + nvme_device_path).c_str());
+    return false;
+  }
+
+  return true;
+}
+
+void NoFDevice::close() {
+  if (fd >= 0) {
+    ::close(fd);
+    fd = -1;
+  }
+  if (fabrics_fd >= 0) {
+    ::close(fabrics_fd);
+    fabrics_fd = -1;
+  }
+}
+
+bool NoFDevice::submit_read(uint64_t lba, uint32_t block_count, void* buf) {
+  struct nvme_user_io io = {};
+  io.opcode = 0x02;
+  io.nblocks = block_count - 1;
+  io.addr = (__u64)(uintptr_t)buf;
+  io.slba = lba;
+  io.nsid = 1;
+
+  int ret = ioctl(fd, NVME_IOCTL_SUBMIT_IO, &io);
+  if (ret < 0) {
+    perror("Read failed");
+    return false;
+  }
+
+  read_ios++;
+  read_bytes += block_count * 512;
+  return true;
+}
+
+bool NoFDevice::submit_write(uint64_t lba, uint32_t block_count, void* buf) {
+  struct nvme_user_io io = {};
+  io.opcode = 0x01;
+  io.nblocks = block_count - 1;
+  io.addr = (__u64)(uintptr_t)buf;
+  io.slba = lba;
+  io.nsid = 1;
+
+  int ret = ioctl(fd, NVME_IOCTL_SUBMIT_IO, &io);
+  if (ret < 0) {
+    perror("Write failed");
+    return false;
+  }
+
+  write_ios++;
+  write_bytes += block_count * 512;
+  return true;
+}
+
+bool NoFDevice::do_io(Object* object) {
+  if (!object || !object->buffer) {
+    std::cerr << "Invalid object or buffer" << std::endl;
+    return false;
+  }
+
+  // 计算 LBA 和块数
+  uint64_t lba = object->oid;  // 使用 oid 作为 LBA
+  uint32_t block_count = (object->size + 511) / 512;  // 向上取整到 512 字节块
+
+  // 根据操作码执行相应的操作
+  switch (object->opcode) {
+    case OpCode::Read:
+      return submit_read(lba, block_count, object->buffer);
+    case OpCode::Write:
+      return submit_write(lba, block_count, object->buffer);
+    default:
+      std::cerr << "Unsupported operation code: " << static_cast<int>(object->opcode) << std::endl;
+      return false;
+  }
+}
+
+bool NoFDevice::is_connected() const {
+  return fd >= 0 && fabrics_fd >= 0;
+}
+
+bool NoFDevice::get_device_info(DeviceInfo& info) {
+  if (!is_connected()) {
+    return false;
+  }
+
+  struct nvme_id_ctrl ctrl;
+  struct nvme_admin_cmd cmd = {};
+  
+  cmd.opcode = NVME_ADMIN_IDENTIFY;
+  cmd.nsid = 0;
+  cmd.addr = (__u64)(uintptr_t)&ctrl;
+  cmd.data_len = sizeof(ctrl);
+  cmd.cdw10 = 1;  // Identify Controller
+
+  if (ioctl(fd, NVME_IOCTL_ADMIN_CMD, &cmd) < 0) {
+    perror("Failed to get device info");
+    return false;
+  }
+
+  info.model_number = std::string((char*)ctrl.mn, sizeof(ctrl.mn));
+  info.serial_number = std::string((char*)ctrl.sn, sizeof(ctrl.sn));
+  info.firmware_revision = std::string((char*)ctrl.fr, sizeof(ctrl.fr));
+  info.total_capacity = (uint64_t)ctrl.tnvmcap[0] | ((uint64_t)ctrl.tnvmcap[1] << 32);
+  
+  return true;
+}

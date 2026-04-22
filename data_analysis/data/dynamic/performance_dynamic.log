@@ -1,0 +1,1158 @@
+>>>> workload config <<<<
+workload name: workloada
+- type: dynamic
+- threads: 1
+- size: 4096
+- hotspot: 0
+- priority: 0
+- time: 60
+workload name: workloadb
+- type: dynamic
+- threads: 1
+- size: 131072
+- hotspot: 0
+- priority: 0
+- time: 60
+workload name: workloadc
+- type: dynamic
+- threads: 1
+- size: 4096
+- hotspot: 1
+- priority: 0
+- time: 60
+workload name: workloadd
+- type: dynamic
+- threads: 1
+- size: 131072
+- hotspot: 1
+- priority: 0
+- time: 60
+workload name: workloade
+- type: dynamic
+- threads: 1
+- size: 4096
+- hotspot: 0
+- priority: 1
+- time: 60
+>>>> device config <<<<
+name: dev-a
+type: local
+size: 107374182400
+path: /dev/nvme0n1
+name: dev-b
+type: nof
+size: 107374182400
+path: /dev/nvme1n1
+addr: trtype:rdma adrfam:IPv4 traddr:10.10.10.4 trsvcid:4420 subnqn:nqn.2024-12.io.spdk:0
+name: dev-c
+type: local
+size: 107374182400
+path: /dev/sda
+name: dev-d
+type: rpc
+size: 107374182400
+path: /dev/sdc
+addr: 10.10.10.4:50051
+use_rdma: 1
+mlx5_common: DevX create TIS failed errno=121 status=0x5 syndrome=0x671120
+mlx5_net: Failed to create TIS 0/0 for [bonding] device mlx5_0.
+mlx5_net: TIS allocation failure
+mlx5_net: probe of PCI device 0000:17:00.0 aborted after encountering an error: Cannot allocate memory
+mlx5_common: Failed to load driver mlx5_eth
+EAL: Requested device 0000:17:00.0 cannot be used
+mlx5_common: DevX create TIS failed errno=121 status=0x5 syndrome=0x671120
+mlx5_net: Failed to create TIS 0/0 for [bonding] device mlx5_1.
+mlx5_net: TIS allocation failure
+mlx5_net: probe of PCI device 0000:17:00.1 aborted after encountering an error: Cannot allocate memory
+mlx5_common: Failed to load driver mlx5_eth
+EAL: Requested device 0000:17:00.1 cannot be used
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W0523 07:28:57.412205 4086619 rdma_helper.cpp:414] Device mlx5_1 port not active
+I0523 07:28:57.412557 4086619 rdma_helper.cpp:483] RDMA device: mlx5_0
+I0523 07:28:57.412562 4086619 rdma_helper.cpp:485] RDMA LID: 11
+I0523 07:28:57.412571 4086619 rdma_helper.cpp:490] RDMA GID Index: 0
+I0523 07:28:57.413271 4086619 block_pool.cpp:145] Start extend rdma memory 1024MB
+>>>> test start <<<<
+[*] Performance test 启动完成，开始监控...
+Workload [workloada] Status:
+Total IOPS : 0, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 0, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 0, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadd] Status:
+Total IOPS : 0, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 0, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Device [dev-a] Status:
+IOPS : 1, Bandwidth (MB/s) : 0
+Device [dev-b] Status:
+IOPS : 0, Bandwidth (MB/s) : 0
+Device [dev-c] Status:
+IOPS : 0, Bandwidth (MB/s) : 0
+Device [dev-d] Status:
+IOPS : 0, Bandwidth (MB/s) : 0
+Workload [workloada] Status:
+Total IOPS : 70036, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 70029, dev-a IOPS : 7
+Workload [workloadb] Status:
+Total IOPS : 1969, dev-c IOPS : 1968, dev-d IOPS : 0, dev-b IOPS : 1, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 70018, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 70016, dev-a IOPS : 2
+Workload [workloadd] Status:
+Total IOPS : 1968, dev-c IOPS : 1967, dev-d IOPS : 0, dev-b IOPS : 1, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87845, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87845
+Device [dev-a] Status:
+IOPS : 87853, Bandwidth (MB/s) : 343
+Device [dev-b] Status:
+IOPS : 140047, Bandwidth (MB/s) : 547
+Device [dev-c] Status:
+IOPS : 3935, Bandwidth (MB/s) : 491
+Device [dev-d] Status:
+IOPS : 0, Bandwidth (MB/s) : 0
+Workload [workloada] Status:
+Total IOPS : 61289, dev-c IOPS : 6251, dev-d IOPS : 0, dev-b IOPS : 55038, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1949, dev-c IOPS : 1532, dev-d IOPS : 417, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 68998, dev-c IOPS : 2683, dev-d IOPS : 0, dev-b IOPS : 55163, dev-a IOPS : 11152
+Workload [workloadd] Status:
+Total IOPS : 1949, dev-c IOPS : 1533, dev-d IOPS : 416, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87271, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87271
+Device [dev-a] Status:
+IOPS : 98423, Bandwidth (MB/s) : 384
+Device [dev-b] Status:
+IOPS : 110201, Bandwidth (MB/s) : 430
+Device [dev-c] Status:
+IOPS : 11999, Bandwidth (MB/s) : 418
+Device [dev-d] Status:
+IOPS : 833, Bandwidth (MB/s) : 104
+Workload [workloada] Status:
+Total IOPS : 27796, dev-c IOPS : 27796, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1961, dev-c IOPS : 0, dev-d IOPS : 1961, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62104, dev-c IOPS : 12447, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49657
+Workload [workloadd] Status:
+Total IOPS : 1962, dev-c IOPS : 0, dev-d IOPS : 1962, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87025, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87025
+Device [dev-a] Status:
+IOPS : 136684, Bandwidth (MB/s) : 533
+Device [dev-b] Status:
+IOPS : 0, Bandwidth (MB/s) : 0
+Device [dev-c] Status:
+IOPS : 40245, Bandwidth (MB/s) : 157
+Device [dev-d] Status:
+IOPS : 3923, Bandwidth (MB/s) : 490
+Workload [workloada] Status:
+Total IOPS : 29287, dev-c IOPS : 29287, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1961, dev-c IOPS : 0, dev-d IOPS : 1961, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 59855, dev-c IOPS : 11881, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 47974
+Workload [workloadd] Status:
+Total IOPS : 1961, dev-c IOPS : 0, dev-d IOPS : 1961, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86521, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86521
+Device [dev-a] Status:
+IOPS : 134495, Bandwidth (MB/s) : 525
+Device [dev-b] Status:
+IOPS : 0, Bandwidth (MB/s) : 0
+Device [dev-c] Status:
+IOPS : 41168, Bandwidth (MB/s) : 160
+Device [dev-d] Status:
+IOPS : 3922, Bandwidth (MB/s) : 490
+Workload [workloada] Status:
+Total IOPS : 27781, dev-c IOPS : 27781, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1962, dev-c IOPS : 0, dev-d IOPS : 1962, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61676, dev-c IOPS : 12392, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49284
+Workload [workloadd] Status:
+Total IOPS : 1961, dev-c IOPS : 0, dev-d IOPS : 1961, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86054, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86054
+Device [dev-a] Status:
+IOPS : 135339, Bandwidth (MB/s) : 528
+Device [dev-b] Status:
+IOPS : 0, Bandwidth (MB/s) : 0
+Device [dev-c] Status:
+IOPS : 40174, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3923, Bandwidth (MB/s) : 490
+Workload [workloada] Status:
+Total IOPS : 27745, dev-c IOPS : 27745, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1962, dev-c IOPS : 0, dev-d IOPS : 1962, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61680, dev-c IOPS : 12400, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49280
+Workload [workloadd] Status:
+Total IOPS : 1963, dev-c IOPS : 0, dev-d IOPS : 1963, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86394, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86394
+Device [dev-a] Status:
+IOPS : 135671, Bandwidth (MB/s) : 529
+Device [dev-b] Status:
+IOPS : 0, Bandwidth (MB/s) : 0
+Device [dev-c] Status:
+IOPS : 40146, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3925, Bandwidth (MB/s) : 490
+Workload [workloada] Status:
+Total IOPS : 28219, dev-c IOPS : 28219, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1917, dev-c IOPS : 0, dev-d IOPS : 1917, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61623, dev-c IOPS : 12323, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49300
+Workload [workloadd] Status:
+Total IOPS : 4993, dev-c IOPS : 0, dev-d IOPS : 1609, dev-b IOPS : 3384, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86055, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86055
+Device [dev-a] Status:
+IOPS : 135356, Bandwidth (MB/s) : 528
+Device [dev-b] Status:
+IOPS : 3385, Bandwidth (MB/s) : 423
+Device [dev-c] Status:
+IOPS : 40541, Bandwidth (MB/s) : 158
+Device [dev-d] Status:
+IOPS : 3526, Bandwidth (MB/s) : 440
+Workload [workloada] Status:
+Total IOPS : 28035, dev-c IOPS : 28035, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1898, dev-c IOPS : 0, dev-d IOPS : 1898, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62104, dev-c IOPS : 12315, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49789
+Workload [workloadd] Status:
+Total IOPS : 7111, dev-c IOPS : 0, dev-d IOPS : 1337, dev-b IOPS : 5774, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 85820, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 85820
+Device [dev-a] Status:
+IOPS : 135610, Bandwidth (MB/s) : 529
+Device [dev-b] Status:
+IOPS : 5774, Bandwidth (MB/s) : 721
+Device [dev-c] Status:
+IOPS : 40350, Bandwidth (MB/s) : 157
+Device [dev-d] Status:
+IOPS : 3235, Bandwidth (MB/s) : 404
+Workload [workloada] Status:
+Total IOPS : 32752, dev-c IOPS : 32752, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1879, dev-c IOPS : 0, dev-d IOPS : 1879, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 63351, dev-c IOPS : 12785, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 50566
+Workload [workloadd] Status:
+Total IOPS : 6769, dev-c IOPS : 0, dev-d IOPS : 1383, dev-b IOPS : 5386, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86457, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86458
+Device [dev-a] Status:
+IOPS : 137024, Bandwidth (MB/s) : 535
+Device [dev-b] Status:
+IOPS : 5385, Bandwidth (MB/s) : 673
+Device [dev-c] Status:
+IOPS : 45537, Bandwidth (MB/s) : 177
+Device [dev-d] Status:
+IOPS : 3262, Bandwidth (MB/s) : 407
+Workload [workloada] Status:
+Total IOPS : 31469, dev-c IOPS : 31469, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1879, dev-c IOPS : 0, dev-d IOPS : 1879, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62654, dev-c IOPS : 12566, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 50088
+Workload [workloadd] Status:
+Total IOPS : 6727, dev-c IOPS : 0, dev-d IOPS : 1375, dev-b IOPS : 5352, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86436, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86435
+Device [dev-a] Status:
+IOPS : 136525, Bandwidth (MB/s) : 533
+Device [dev-b] Status:
+IOPS : 5352, Bandwidth (MB/s) : 669
+Device [dev-c] Status:
+IOPS : 44034, Bandwidth (MB/s) : 172
+Device [dev-d] Status:
+IOPS : 3254, Bandwidth (MB/s) : 406
+Workload [workloada] Status:
+Total IOPS : 27690, dev-c IOPS : 27690, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1892, dev-c IOPS : 0, dev-d IOPS : 1892, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61879, dev-c IOPS : 12399, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49480
+Workload [workloadd] Status:
+Total IOPS : 6730, dev-c IOPS : 0, dev-d IOPS : 1369, dev-b IOPS : 5361, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86452, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86452
+Device [dev-a] Status:
+IOPS : 135931, Bandwidth (MB/s) : 530
+Device [dev-b] Status:
+IOPS : 5361, Bandwidth (MB/s) : 670
+Device [dev-c] Status:
+IOPS : 40089, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3261, Bandwidth (MB/s) : 407
+Workload [workloada] Status:
+Total IOPS : 28304, dev-c IOPS : 28304, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1879, dev-c IOPS : 0, dev-d IOPS : 1879, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61795, dev-c IOPS : 12444, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49351
+Workload [workloadd] Status:
+Total IOPS : 6715, dev-c IOPS : 0, dev-d IOPS : 1391, dev-b IOPS : 5324, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 85357, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 85357
+Device [dev-a] Status:
+IOPS : 134707, Bandwidth (MB/s) : 526
+Device [dev-b] Status:
+IOPS : 5324, Bandwidth (MB/s) : 665
+Device [dev-c] Status:
+IOPS : 40749, Bandwidth (MB/s) : 159
+Device [dev-d] Status:
+IOPS : 3271, Bandwidth (MB/s) : 408
+Workload [workloada] Status:
+Total IOPS : 28658, dev-c IOPS : 28658, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1894, dev-c IOPS : 0, dev-d IOPS : 1894, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61878, dev-c IOPS : 12393, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49485
+Workload [workloadd] Status:
+Total IOPS : 6743, dev-c IOPS : 0, dev-d IOPS : 1388, dev-b IOPS : 5355, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 84499, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 84499
+Device [dev-a] Status:
+IOPS : 133982, Bandwidth (MB/s) : 523
+Device [dev-b] Status:
+IOPS : 5355, Bandwidth (MB/s) : 669
+Device [dev-c] Status:
+IOPS : 41051, Bandwidth (MB/s) : 160
+Device [dev-d] Status:
+IOPS : 3281, Bandwidth (MB/s) : 410
+Workload [workloada] Status:
+Total IOPS : 29022, dev-c IOPS : 29022, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1884, dev-c IOPS : 0, dev-d IOPS : 1884, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62090, dev-c IOPS : 12452, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49638
+Workload [workloadd] Status:
+Total IOPS : 6912, dev-c IOPS : 0, dev-d IOPS : 1356, dev-b IOPS : 5556, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 83784, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 83784
+Device [dev-a] Status:
+IOPS : 133426, Bandwidth (MB/s) : 521
+Device [dev-b] Status:
+IOPS : 5556, Bandwidth (MB/s) : 694
+Device [dev-c] Status:
+IOPS : 41474, Bandwidth (MB/s) : 162
+Device [dev-d] Status:
+IOPS : 3240, Bandwidth (MB/s) : 405
+Workload [workloada] Status:
+Total IOPS : 27741, dev-c IOPS : 27741, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1901, dev-c IOPS : 0, dev-d IOPS : 1901, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62164, dev-c IOPS : 12338, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49826
+Workload [workloadd] Status:
+Total IOPS : 6839, dev-c IOPS : 0, dev-d IOPS : 1359, dev-b IOPS : 5480, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86615, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86615
+Device [dev-a] Status:
+IOPS : 136440, Bandwidth (MB/s) : 532
+Device [dev-b] Status:
+IOPS : 5480, Bandwidth (MB/s) : 685
+Device [dev-c] Status:
+IOPS : 40078, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3260, Bandwidth (MB/s) : 407
+Workload [workloada] Status:
+Total IOPS : 28326, dev-c IOPS : 28326, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1944, dev-c IOPS : 0, dev-d IOPS : 1944, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62359, dev-c IOPS : 12500, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49859
+Workload [workloadd] Status:
+Total IOPS : 6750, dev-c IOPS : 0, dev-d IOPS : 1354, dev-b IOPS : 5396, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 85741, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 85741
+Device [dev-a] Status:
+IOPS : 135599, Bandwidth (MB/s) : 529
+Device [dev-b] Status:
+IOPS : 5396, Bandwidth (MB/s) : 674
+Device [dev-c] Status:
+IOPS : 40826, Bandwidth (MB/s) : 159
+Device [dev-d] Status:
+IOPS : 3298, Bandwidth (MB/s) : 412
+Workload [workloada] Status:
+Total IOPS : 28053, dev-c IOPS : 28053, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1938, dev-c IOPS : 0, dev-d IOPS : 1938, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62390, dev-c IOPS : 12431, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49959
+Workload [workloadd] Status:
+Total IOPS : 6875, dev-c IOPS : 0, dev-d IOPS : 1347, dev-b IOPS : 5528, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86590, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86590
+Device [dev-a] Status:
+IOPS : 136548, Bandwidth (MB/s) : 533
+Device [dev-b] Status:
+IOPS : 5528, Bandwidth (MB/s) : 691
+Device [dev-c] Status:
+IOPS : 40485, Bandwidth (MB/s) : 158
+Device [dev-d] Status:
+IOPS : 3286, Bandwidth (MB/s) : 410
+Workload [workloada] Status:
+Total IOPS : 28559, dev-c IOPS : 28559, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1892, dev-c IOPS : 0, dev-d IOPS : 1892, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62251, dev-c IOPS : 12623, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49628
+Workload [workloadd] Status:
+Total IOPS : 6796, dev-c IOPS : 0, dev-d IOPS : 1354, dev-b IOPS : 5442, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86272, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86272
+Device [dev-a] Status:
+IOPS : 135899, Bandwidth (MB/s) : 530
+Device [dev-b] Status:
+IOPS : 5442, Bandwidth (MB/s) : 680
+Device [dev-c] Status:
+IOPS : 41182, Bandwidth (MB/s) : 160
+Device [dev-d] Status:
+IOPS : 3245, Bandwidth (MB/s) : 405
+Workload [workloada] Status:
+Total IOPS : 29240, dev-c IOPS : 29240, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1914, dev-c IOPS : 0, dev-d IOPS : 1914, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62893, dev-c IOPS : 12631, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 50262
+Workload [workloadd] Status:
+Total IOPS : 6863, dev-c IOPS : 0, dev-d IOPS : 1366, dev-b IOPS : 5497, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 83801, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 83801
+Device [dev-a] Status:
+IOPS : 134063, Bandwidth (MB/s) : 523
+Device [dev-b] Status:
+IOPS : 5497, Bandwidth (MB/s) : 687
+Device [dev-c] Status:
+IOPS : 41872, Bandwidth (MB/s) : 163
+Device [dev-d] Status:
+IOPS : 3280, Bandwidth (MB/s) : 410
+Workload [workloada] Status:
+Total IOPS : 30133, dev-c IOPS : 30133, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1899, dev-c IOPS : 0, dev-d IOPS : 1899, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 63229, dev-c IOPS : 12604, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 50625
+Workload [workloadd] Status:
+Total IOPS : 6920, dev-c IOPS : 0, dev-d IOPS : 1363, dev-b IOPS : 5557, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 81144, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 81144
+Device [dev-a] Status:
+IOPS : 131771, Bandwidth (MB/s) : 514
+Device [dev-b] Status:
+IOPS : 5557, Bandwidth (MB/s) : 694
+Device [dev-c] Status:
+IOPS : 42734, Bandwidth (MB/s) : 166
+Device [dev-d] Status:
+IOPS : 3262, Bandwidth (MB/s) : 407
+Workload [workloada] Status:
+Total IOPS : 30255, dev-c IOPS : 30255, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1906, dev-c IOPS : 0, dev-d IOPS : 1906, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61471, dev-c IOPS : 12350, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49121
+Workload [workloadd] Status:
+Total IOPS : 6903, dev-c IOPS : 0, dev-d IOPS : 1372, dev-b IOPS : 5531, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 82301, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 82301
+Device [dev-a] Status:
+IOPS : 131422, Bandwidth (MB/s) : 513
+Device [dev-b] Status:
+IOPS : 5531, Bandwidth (MB/s) : 691
+Device [dev-c] Status:
+IOPS : 42607, Bandwidth (MB/s) : 166
+Device [dev-d] Status:
+IOPS : 3278, Bandwidth (MB/s) : 409
+Workload [workloada] Status:
+Total IOPS : 30282, dev-c IOPS : 30282, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1917, dev-c IOPS : 0, dev-d IOPS : 1917, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62662, dev-c IOPS : 12575, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 50087
+Workload [workloadd] Status:
+Total IOPS : 6864, dev-c IOPS : 0, dev-d IOPS : 1366, dev-b IOPS : 5498, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 80651, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 80651
+Device [dev-a] Status:
+IOPS : 130738, Bandwidth (MB/s) : 510
+Device [dev-b] Status:
+IOPS : 5498, Bandwidth (MB/s) : 687
+Device [dev-c] Status:
+IOPS : 42856, Bandwidth (MB/s) : 167
+Device [dev-d] Status:
+IOPS : 3283, Bandwidth (MB/s) : 410
+Workload [workloada] Status:
+Total IOPS : 28366, dev-c IOPS : 28366, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1944, dev-c IOPS : 0, dev-d IOPS : 1944, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61659, dev-c IOPS : 12218, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49441
+Workload [workloadd] Status:
+Total IOPS : 6703, dev-c IOPS : 0, dev-d IOPS : 1358, dev-b IOPS : 5345, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86786, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86786
+Device [dev-a] Status:
+IOPS : 136225, Bandwidth (MB/s) : 532
+Device [dev-b] Status:
+IOPS : 5345, Bandwidth (MB/s) : 668
+Device [dev-c] Status:
+IOPS : 40585, Bandwidth (MB/s) : 158
+Device [dev-d] Status:
+IOPS : 3303, Bandwidth (MB/s) : 412
+Workload [workloada] Status:
+Total IOPS : 28376, dev-c IOPS : 28376, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1932, dev-c IOPS : 0, dev-d IOPS : 1932, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62458, dev-c IOPS : 12490, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49969
+Workload [workloadd] Status:
+Total IOPS : 6954, dev-c IOPS : 0, dev-d IOPS : 1334, dev-b IOPS : 5620, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87332, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87332
+Device [dev-a] Status:
+IOPS : 137303, Bandwidth (MB/s) : 536
+Device [dev-b] Status:
+IOPS : 5620, Bandwidth (MB/s) : 702
+Device [dev-c] Status:
+IOPS : 40865, Bandwidth (MB/s) : 159
+Device [dev-d] Status:
+IOPS : 3265, Bandwidth (MB/s) : 408
+Workload [workloada] Status:
+Total IOPS : 28948, dev-c IOPS : 28949, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1918, dev-c IOPS : 0, dev-d IOPS : 1918, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62329, dev-c IOPS : 12545, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49784
+Workload [workloadd] Status:
+Total IOPS : 6957, dev-c IOPS : 0, dev-d IOPS : 1342, dev-b IOPS : 5615, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86914, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86914
+Device [dev-a] Status:
+IOPS : 136699, Bandwidth (MB/s) : 533
+Device [dev-b] Status:
+IOPS : 5615, Bandwidth (MB/s) : 701
+Device [dev-c] Status:
+IOPS : 41495, Bandwidth (MB/s) : 162
+Device [dev-d] Status:
+IOPS : 3260, Bandwidth (MB/s) : 407
+Workload [workloada] Status:
+Total IOPS : 29732, dev-c IOPS : 29731, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1940, dev-c IOPS : 0, dev-d IOPS : 1940, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62011, dev-c IOPS : 12345, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49665
+Workload [workloadd] Status:
+Total IOPS : 6713, dev-c IOPS : 0, dev-d IOPS : 1345, dev-b IOPS : 5368, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86840, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86840
+Device [dev-a] Status:
+IOPS : 136503, Bandwidth (MB/s) : 533
+Device [dev-b] Status:
+IOPS : 5368, Bandwidth (MB/s) : 671
+Device [dev-c] Status:
+IOPS : 42077, Bandwidth (MB/s) : 164
+Device [dev-d] Status:
+IOPS : 3285, Bandwidth (MB/s) : 410
+Workload [workloada] Status:
+Total IOPS : 35063, dev-c IOPS : 35063, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1916, dev-c IOPS : 0, dev-d IOPS : 1916, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 64768, dev-c IOPS : 12816, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 51952
+Workload [workloadd] Status:
+Total IOPS : 6832, dev-c IOPS : 0, dev-d IOPS : 1346, dev-b IOPS : 5486, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86929, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86929
+Device [dev-a] Status:
+IOPS : 138880, Bandwidth (MB/s) : 542
+Device [dev-b] Status:
+IOPS : 5486, Bandwidth (MB/s) : 685
+Device [dev-c] Status:
+IOPS : 47877, Bandwidth (MB/s) : 187
+Device [dev-d] Status:
+IOPS : 3262, Bandwidth (MB/s) : 407
+Workload [workloada] Status:
+Total IOPS : 33066, dev-c IOPS : 33066, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1958, dev-c IOPS : 0, dev-d IOPS : 1958, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 63846, dev-c IOPS : 12872, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 50974
+Workload [workloadd] Status:
+Total IOPS : 6806, dev-c IOPS : 0, dev-d IOPS : 1343, dev-b IOPS : 5463, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87020, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87020
+Device [dev-a] Status:
+IOPS : 137995, Bandwidth (MB/s) : 539
+Device [dev-b] Status:
+IOPS : 5463, Bandwidth (MB/s) : 682
+Device [dev-c] Status:
+IOPS : 45938, Bandwidth (MB/s) : 179
+Device [dev-d] Status:
+IOPS : 3301, Bandwidth (MB/s) : 412
+Workload [workloada] Status:
+Total IOPS : 31988, dev-c IOPS : 31988, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1923, dev-c IOPS : 0, dev-d IOPS : 1923, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62344, dev-c IOPS : 12386, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49958
+Workload [workloadd] Status:
+Total IOPS : 6669, dev-c IOPS : 0, dev-d IOPS : 1382, dev-b IOPS : 5287, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86750, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86750
+Device [dev-a] Status:
+IOPS : 136708, Bandwidth (MB/s) : 534
+Device [dev-b] Status:
+IOPS : 5287, Bandwidth (MB/s) : 660
+Device [dev-c] Status:
+IOPS : 44376, Bandwidth (MB/s) : 173
+Device [dev-d] Status:
+IOPS : 3305, Bandwidth (MB/s) : 413
+Workload [workloada] Status:
+Total IOPS : 34936, dev-c IOPS : 34936, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1922, dev-c IOPS : 0, dev-d IOPS : 1922, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 64562, dev-c IOPS : 12962, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 51600
+Workload [workloadd] Status:
+Total IOPS : 6608, dev-c IOPS : 0, dev-d IOPS : 1324, dev-b IOPS : 5284, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87190, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87190
+Device [dev-a] Status:
+IOPS : 138790, Bandwidth (MB/s) : 542
+Device [dev-b] Status:
+IOPS : 5284, Bandwidth (MB/s) : 660
+Device [dev-c] Status:
+IOPS : 47898, Bandwidth (MB/s) : 187
+Device [dev-d] Status:
+IOPS : 3246, Bandwidth (MB/s) : 405
+Workload [workloada] Status:
+Total IOPS : 32267, dev-c IOPS : 32267, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1937, dev-c IOPS : 0, dev-d IOPS : 1937, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62947, dev-c IOPS : 12647, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 50300
+Workload [workloadd] Status:
+Total IOPS : 6601, dev-c IOPS : 0, dev-d IOPS : 1370, dev-b IOPS : 5231, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87006, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87006
+Device [dev-a] Status:
+IOPS : 137306, Bandwidth (MB/s) : 536
+Device [dev-b] Status:
+IOPS : 5231, Bandwidth (MB/s) : 653
+Device [dev-c] Status:
+IOPS : 44913, Bandwidth (MB/s) : 175
+Device [dev-d] Status:
+IOPS : 3307, Bandwidth (MB/s) : 413
+Workload [workloada] Status:
+Total IOPS : 31893, dev-c IOPS : 31893, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1927, dev-c IOPS : 0, dev-d IOPS : 1927, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61502, dev-c IOPS : 12373, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49129
+Workload [workloadd] Status:
+Total IOPS : 6885, dev-c IOPS : 0, dev-d IOPS : 1383, dev-b IOPS : 5502, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86587, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86588
+Device [dev-a] Status:
+IOPS : 135717, Bandwidth (MB/s) : 530
+Device [dev-b] Status:
+IOPS : 5502, Bandwidth (MB/s) : 687
+Device [dev-c] Status:
+IOPS : 44266, Bandwidth (MB/s) : 172
+Device [dev-d] Status:
+IOPS : 3311, Bandwidth (MB/s) : 413
+Workload [workloada] Status:
+Total IOPS : 34897, dev-c IOPS : 34897, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1903, dev-c IOPS : 0, dev-d IOPS : 1903, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 64347, dev-c IOPS : 12946, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 51402
+Workload [workloadd] Status:
+Total IOPS : 6888, dev-c IOPS : 0, dev-d IOPS : 1384, dev-b IOPS : 5504, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86596, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86595
+Device [dev-a] Status:
+IOPS : 137997, Bandwidth (MB/s) : 539
+Device [dev-b] Status:
+IOPS : 5504, Bandwidth (MB/s) : 688
+Device [dev-c] Status:
+IOPS : 47843, Bandwidth (MB/s) : 186
+Device [dev-d] Status:
+IOPS : 3286, Bandwidth (MB/s) : 410
+Workload [workloada] Status:
+Total IOPS : 35087, dev-c IOPS : 35087, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1918, dev-c IOPS : 0, dev-d IOPS : 1918, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 64582, dev-c IOPS : 12868, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 51713
+Workload [workloadd] Status:
+Total IOPS : 6893, dev-c IOPS : 0, dev-d IOPS : 1359, dev-b IOPS : 5534, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86951, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86951
+Device [dev-a] Status:
+IOPS : 138667, Bandwidth (MB/s) : 541
+Device [dev-b] Status:
+IOPS : 5534, Bandwidth (MB/s) : 691
+Device [dev-c] Status:
+IOPS : 47956, Bandwidth (MB/s) : 187
+Device [dev-d] Status:
+IOPS : 3277, Bandwidth (MB/s) : 409
+Workload [workloada] Status:
+Total IOPS : 35137, dev-c IOPS : 35137, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1909, dev-c IOPS : 0, dev-d IOPS : 1909, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 64666, dev-c IOPS : 12830, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 51836
+Workload [workloadd] Status:
+Total IOPS : 7132, dev-c IOPS : 0, dev-d IOPS : 1344, dev-b IOPS : 5788, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86861, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86861
+Device [dev-a] Status:
+IOPS : 138695, Bandwidth (MB/s) : 541
+Device [dev-b] Status:
+IOPS : 5788, Bandwidth (MB/s) : 723
+Device [dev-c] Status:
+IOPS : 47966, Bandwidth (MB/s) : 187
+Device [dev-d] Status:
+IOPS : 3253, Bandwidth (MB/s) : 406
+Workload [workloada] Status:
+Total IOPS : 32581, dev-c IOPS : 32581, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1924, dev-c IOPS : 0, dev-d IOPS : 1924, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 64036, dev-c IOPS : 12647, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 51389
+Workload [workloadd] Status:
+Total IOPS : 6742, dev-c IOPS : 0, dev-d IOPS : 1391, dev-b IOPS : 5351, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87071, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87071
+Device [dev-a] Status:
+IOPS : 138461, Bandwidth (MB/s) : 540
+Device [dev-b] Status:
+IOPS : 5351, Bandwidth (MB/s) : 668
+Device [dev-c] Status:
+IOPS : 45227, Bandwidth (MB/s) : 176
+Device [dev-d] Status:
+IOPS : 3315, Bandwidth (MB/s) : 414
+Workload [workloada] Status:
+Total IOPS : 27710, dev-c IOPS : 27711, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1968, dev-c IOPS : 0, dev-d IOPS : 1968, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62025, dev-c IOPS : 12516, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49509
+Workload [workloadd] Status:
+Total IOPS : 6758, dev-c IOPS : 0, dev-d IOPS : 1360, dev-b IOPS : 5398, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87297, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87297
+Device [dev-a] Status:
+IOPS : 136805, Bandwidth (MB/s) : 534
+Device [dev-b] Status:
+IOPS : 5398, Bandwidth (MB/s) : 674
+Device [dev-c] Status:
+IOPS : 40227, Bandwidth (MB/s) : 157
+Device [dev-d] Status:
+IOPS : 3328, Bandwidth (MB/s) : 416
+Workload [workloada] Status:
+Total IOPS : 30078, dev-c IOPS : 30077, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1990, dev-c IOPS : 0, dev-d IOPS : 1990, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62692, dev-c IOPS : 12406, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 50286
+Workload [workloadd] Status:
+Total IOPS : 6526, dev-c IOPS : 0, dev-d IOPS : 1365, dev-b IOPS : 5161, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87199, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87199
+Device [dev-a] Status:
+IOPS : 137485, Bandwidth (MB/s) : 537
+Device [dev-b] Status:
+IOPS : 5161, Bandwidth (MB/s) : 645
+Device [dev-c] Status:
+IOPS : 42484, Bandwidth (MB/s) : 165
+Device [dev-d] Status:
+IOPS : 3355, Bandwidth (MB/s) : 419
+Workload [workloada] Status:
+Total IOPS : 30410, dev-c IOPS : 30410, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1981, dev-c IOPS : 0, dev-d IOPS : 1981, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62513, dev-c IOPS : 12535, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49978
+Workload [workloadd] Status:
+Total IOPS : 6750, dev-c IOPS : 0, dev-d IOPS : 1342, dev-b IOPS : 5408, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87459, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87459
+Device [dev-a] Status:
+IOPS : 137435, Bandwidth (MB/s) : 536
+Device [dev-b] Status:
+IOPS : 5408, Bandwidth (MB/s) : 676
+Device [dev-c] Status:
+IOPS : 42945, Bandwidth (MB/s) : 167
+Device [dev-d] Status:
+IOPS : 3323, Bandwidth (MB/s) : 415
+Workload [workloada] Status:
+Total IOPS : 27899, dev-c IOPS : 27899, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1955, dev-c IOPS : 0, dev-d IOPS : 1955, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62101, dev-c IOPS : 12351, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49750
+Workload [workloadd] Status:
+Total IOPS : 6846, dev-c IOPS : 0, dev-d IOPS : 1339, dev-b IOPS : 5507, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87479, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87479
+Device [dev-a] Status:
+IOPS : 137231, Bandwidth (MB/s) : 536
+Device [dev-b] Status:
+IOPS : 5507, Bandwidth (MB/s) : 688
+Device [dev-c] Status:
+IOPS : 40250, Bandwidth (MB/s) : 157
+Device [dev-d] Status:
+IOPS : 3294, Bandwidth (MB/s) : 411
+Workload [workloada] Status:
+Total IOPS : 29216, dev-c IOPS : 29216, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1962, dev-c IOPS : 0, dev-d IOPS : 1962, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62500, dev-c IOPS : 12435, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 50065
+Workload [workloadd] Status:
+Total IOPS : 6908, dev-c IOPS : 0, dev-d IOPS : 1328, dev-b IOPS : 5580, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87010, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87010
+Device [dev-a] Status:
+IOPS : 137074, Bandwidth (MB/s) : 535
+Device [dev-b] Status:
+IOPS : 5581, Bandwidth (MB/s) : 697
+Device [dev-c] Status:
+IOPS : 41652, Bandwidth (MB/s) : 162
+Device [dev-d] Status:
+IOPS : 3290, Bandwidth (MB/s) : 411
+Workload [workloada] Status:
+Total IOPS : 34883, dev-c IOPS : 34883, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1975, dev-c IOPS : 0, dev-d IOPS : 1975, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 64291, dev-c IOPS : 12967, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 51324
+Workload [workloadd] Status:
+Total IOPS : 6891, dev-c IOPS : 0, dev-d IOPS : 1345, dev-b IOPS : 5546, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 87167, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 87167
+Device [dev-a] Status:
+IOPS : 138493, Bandwidth (MB/s) : 540
+Device [dev-b] Status:
+IOPS : 5545, Bandwidth (MB/s) : 693
+Device [dev-c] Status:
+IOPS : 47849, Bandwidth (MB/s) : 186
+Device [dev-d] Status:
+IOPS : 3320, Bandwidth (MB/s) : 415
+Workload [workloada] Status:
+Total IOPS : 34885, dev-c IOPS : 34885, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1966, dev-c IOPS : 0, dev-d IOPS : 1966, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 64402, dev-c IOPS : 12791, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 51611
+Workload [workloadd] Status:
+Total IOPS : 6796, dev-c IOPS : 0, dev-d IOPS : 1341, dev-b IOPS : 5455, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86831, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86831
+Device [dev-a] Status:
+IOPS : 138443, Bandwidth (MB/s) : 540
+Device [dev-b] Status:
+IOPS : 5455, Bandwidth (MB/s) : 681
+Device [dev-c] Status:
+IOPS : 47675, Bandwidth (MB/s) : 186
+Device [dev-d] Status:
+IOPS : 3307, Bandwidth (MB/s) : 413
+Workload [workloada] Status:
+Total IOPS : 34236, dev-c IOPS : 34236, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1940, dev-c IOPS : 0, dev-d IOPS : 1940, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 64168, dev-c IOPS : 12830, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 51338
+Workload [workloadd] Status:
+Total IOPS : 6923, dev-c IOPS : 0, dev-d IOPS : 1334, dev-b IOPS : 5589, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86625, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86625
+Device [dev-a] Status:
+IOPS : 137959, Bandwidth (MB/s) : 538
+Device [dev-b] Status:
+IOPS : 5589, Bandwidth (MB/s) : 698
+Device [dev-c] Status:
+IOPS : 47068, Bandwidth (MB/s) : 183
+Device [dev-d] Status:
+IOPS : 3274, Bandwidth (MB/s) : 409
+Workload [workloada] Status:
+Total IOPS : 30771, dev-c IOPS : 30771, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1959, dev-c IOPS : 0, dev-d IOPS : 1958, dev-b IOPS : 1, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62928, dev-c IOPS : 12549, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 50379
+Workload [workloadd] Status:
+Total IOPS : 6788, dev-c IOPS : 0, dev-d IOPS : 1344, dev-b IOPS : 5444, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86472, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86472
+Device [dev-a] Status:
+IOPS : 136851, Bandwidth (MB/s) : 534
+Device [dev-b] Status:
+IOPS : 5445, Bandwidth (MB/s) : 680
+Device [dev-c] Status:
+IOPS : 43319, Bandwidth (MB/s) : 169
+Device [dev-d] Status:
+IOPS : 3302, Bandwidth (MB/s) : 412
+Workload [workloada] Status:
+Total IOPS : 30556, dev-c IOPS : 30556, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1953, dev-c IOPS : 0, dev-d IOPS : 1953, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62884, dev-c IOPS : 12591, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 50293
+Workload [workloadd] Status:
+Total IOPS : 6693, dev-c IOPS : 0, dev-d IOPS : 1364, dev-b IOPS : 5329, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86652, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86652
+Device [dev-a] Status:
+IOPS : 136946, Bandwidth (MB/s) : 534
+Device [dev-b] Status:
+IOPS : 5329, Bandwidth (MB/s) : 666
+Device [dev-c] Status:
+IOPS : 43148, Bandwidth (MB/s) : 168
+Device [dev-d] Status:
+IOPS : 3318, Bandwidth (MB/s) : 414
+Workload [workloada] Status:
+Total IOPS : 27716, dev-c IOPS : 27716, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1940, dev-c IOPS : 0, dev-d IOPS : 1940, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61844, dev-c IOPS : 12469, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49375
+Workload [workloadd] Status:
+Total IOPS : 6637, dev-c IOPS : 0, dev-d IOPS : 1366, dev-b IOPS : 5271, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86512, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86512
+Device [dev-a] Status:
+IOPS : 135887, Bandwidth (MB/s) : 530
+Device [dev-b] Status:
+IOPS : 5271, Bandwidth (MB/s) : 658
+Device [dev-c] Status:
+IOPS : 40184, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3305, Bandwidth (MB/s) : 413
+Workload [workloada] Status:
+Total IOPS : 27715, dev-c IOPS : 27715, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1950, dev-c IOPS : 0, dev-d IOPS : 1950, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61827, dev-c IOPS : 12440, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49387
+Workload [workloadd] Status:
+Total IOPS : 6573, dev-c IOPS : 0, dev-d IOPS : 1366, dev-b IOPS : 5207, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86406, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86407
+Device [dev-a] Status:
+IOPS : 135794, Bandwidth (MB/s) : 530
+Device [dev-b] Status:
+IOPS : 5207, Bandwidth (MB/s) : 650
+Device [dev-c] Status:
+IOPS : 40155, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3316, Bandwidth (MB/s) : 414
+Workload [workloada] Status:
+Total IOPS : 27737, dev-c IOPS : 27737, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1959, dev-c IOPS : 0, dev-d IOPS : 1959, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61960, dev-c IOPS : 12365, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49595
+Workload [workloadd] Status:
+Total IOPS : 6858, dev-c IOPS : 0, dev-d IOPS : 1321, dev-b IOPS : 5537, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86346, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86345
+Device [dev-a] Status:
+IOPS : 135939, Bandwidth (MB/s) : 531
+Device [dev-b] Status:
+IOPS : 5537, Bandwidth (MB/s) : 692
+Device [dev-c] Status:
+IOPS : 40102, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3280, Bandwidth (MB/s) : 410
+Workload [workloada] Status:
+Total IOPS : 27687, dev-c IOPS : 27687, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1947, dev-c IOPS : 0, dev-d IOPS : 1947, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62167, dev-c IOPS : 12349, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49818
+Workload [workloadd] Status:
+Total IOPS : 6574, dev-c IOPS : 0, dev-d IOPS : 1363, dev-b IOPS : 5211, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86545, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86545
+Device [dev-a] Status:
+IOPS : 136366, Bandwidth (MB/s) : 532
+Device [dev-b] Status:
+IOPS : 5211, Bandwidth (MB/s) : 651
+Device [dev-c] Status:
+IOPS : 40035, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3311, Bandwidth (MB/s) : 413
+Workload [workloada] Status:
+Total IOPS : 27693, dev-c IOPS : 27693, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1936, dev-c IOPS : 0, dev-d IOPS : 1936, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61962, dev-c IOPS : 12452, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49510
+Workload [workloadd] Status:
+Total IOPS : 6817, dev-c IOPS : 0, dev-d IOPS : 1342, dev-b IOPS : 5475, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86580, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86580
+Device [dev-a] Status:
+IOPS : 136089, Bandwidth (MB/s) : 531
+Device [dev-b] Status:
+IOPS : 5476, Bandwidth (MB/s) : 684
+Device [dev-c] Status:
+IOPS : 40145, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3277, Bandwidth (MB/s) : 409
+Workload [workloada] Status:
+Total IOPS : 27734, dev-c IOPS : 27734, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1927, dev-c IOPS : 0, dev-d IOPS : 1927, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62051, dev-c IOPS : 12335, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49716
+Workload [workloadd] Status:
+Total IOPS : 6570, dev-c IOPS : 0, dev-d IOPS : 1378, dev-b IOPS : 5192, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86559, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86559
+Device [dev-a] Status:
+IOPS : 136274, Bandwidth (MB/s) : 532
+Device [dev-b] Status:
+IOPS : 5191, Bandwidth (MB/s) : 648
+Device [dev-c] Status:
+IOPS : 40070, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3305, Bandwidth (MB/s) : 413
+Workload [workloada] Status:
+Total IOPS : 27701, dev-c IOPS : 27701, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1954, dev-c IOPS : 0, dev-d IOPS : 1954, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62131, dev-c IOPS : 12363, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49768
+Workload [workloadd] Status:
+Total IOPS : 6910, dev-c IOPS : 0, dev-d IOPS : 1317, dev-b IOPS : 5593, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86443, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86443
+Device [dev-a] Status:
+IOPS : 136212, Bandwidth (MB/s) : 532
+Device [dev-b] Status:
+IOPS : 5593, Bandwidth (MB/s) : 699
+Device [dev-c] Status:
+IOPS : 40063, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3271, Bandwidth (MB/s) : 408
+Workload [workloada] Status:
+Total IOPS : 27748, dev-c IOPS : 27748, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1944, dev-c IOPS : 0, dev-d IOPS : 1944, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61951, dev-c IOPS : 12365, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49586
+Workload [workloadd] Status:
+Total IOPS : 6757, dev-c IOPS : 0, dev-d IOPS : 1340, dev-b IOPS : 5417, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86381, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86381
+Device [dev-a] Status:
+IOPS : 135968, Bandwidth (MB/s) : 531
+Device [dev-b] Status:
+IOPS : 5417, Bandwidth (MB/s) : 677
+Device [dev-c] Status:
+IOPS : 40113, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3284, Bandwidth (MB/s) : 410
+Workload [workloada] Status:
+Total IOPS : 27883, dev-c IOPS : 27883, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1936, dev-c IOPS : 0, dev-d IOPS : 1936, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62183, dev-c IOPS : 12281, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49902
+Workload [workloadd] Status:
+Total IOPS : 6751, dev-c IOPS : 0, dev-d IOPS : 1334, dev-b IOPS : 5418, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86264, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86264
+Device [dev-a] Status:
+IOPS : 136165, Bandwidth (MB/s) : 531
+Device [dev-b] Status:
+IOPS : 5418, Bandwidth (MB/s) : 677
+Device [dev-c] Status:
+IOPS : 40165, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3270, Bandwidth (MB/s) : 408
+Workload [workloada] Status:
+Total IOPS : 27797, dev-c IOPS : 27797, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1882, dev-c IOPS : 0, dev-d IOPS : 1882, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61664, dev-c IOPS : 12439, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49225
+Workload [workloadd] Status:
+Total IOPS : 6847, dev-c IOPS : 0, dev-d IOPS : 1353, dev-b IOPS : 5493, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86086, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86086
+Device [dev-a] Status:
+IOPS : 135310, Bandwidth (MB/s) : 528
+Device [dev-b] Status:
+IOPS : 5493, Bandwidth (MB/s) : 686
+Device [dev-c] Status:
+IOPS : 40236, Bandwidth (MB/s) : 157
+Device [dev-d] Status:
+IOPS : 3236, Bandwidth (MB/s) : 404
+Workload [workloada] Status:
+Total IOPS : 27839, dev-c IOPS : 27839, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1889, dev-c IOPS : 0, dev-d IOPS : 1889, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 62003, dev-c IOPS : 12252, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49751
+Workload [workloadd] Status:
+Total IOPS : 6650, dev-c IOPS : 0, dev-d IOPS : 1388, dev-b IOPS : 5262, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86568, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86568
+Device [dev-a] Status:
+IOPS : 136322, Bandwidth (MB/s) : 532
+Device [dev-b] Status:
+IOPS : 5262, Bandwidth (MB/s) : 657
+Device [dev-c] Status:
+IOPS : 40090, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3276, Bandwidth (MB/s) : 409
+Workload [workloada] Status:
+Total IOPS : 27819, dev-c IOPS : 27819, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1897, dev-c IOPS : 0, dev-d IOPS : 1897, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61825, dev-c IOPS : 12342, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49484
+Workload [workloadd] Status:
+Total IOPS : 6786, dev-c IOPS : 0, dev-d IOPS : 1366, dev-b IOPS : 5420, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86511, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86511
+Device [dev-a] Status:
+IOPS : 135993, Bandwidth (MB/s) : 531
+Device [dev-b] Status:
+IOPS : 5420, Bandwidth (MB/s) : 677
+Device [dev-c] Status:
+IOPS : 40161, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3263, Bandwidth (MB/s) : 407
+Workload [workloada] Status:
+Total IOPS : 27829, dev-c IOPS : 27829, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadb] Status:
+Total IOPS : 1885, dev-c IOPS : 0, dev-d IOPS : 1885, dev-b IOPS : 0, dev-a IOPS : 0
+Workload [workloadc] Status:
+Total IOPS : 61994, dev-c IOPS : 12343, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 49650
+Workload [workloadd] Status:
+Total IOPS : 6640, dev-c IOPS : 0, dev-d IOPS : 1395, dev-b IOPS : 5245, dev-a IOPS : 0
+Workload [workloade] Status:
+Total IOPS : 86591, dev-c IOPS : 0, dev-d IOPS : 0, dev-b IOPS : 0, dev-a IOPS : 86591
+Device [dev-a] Status:
+IOPS : 136240, Bandwidth (MB/s) : 532
+Device [dev-b] Status:
+IOPS : 5245, Bandwidth (MB/s) : 655
+Device [dev-c] Status:
+IOPS : 40173, Bandwidth (MB/s) : 156
+Device [dev-d] Status:
+IOPS : 3280, Bandwidth (MB/s) : 410
+>>>> test end <<<<
+[*] Performance test 结束，准备退出...

@@ -1,0 +1,29 @@
+{
+  "workloads": [
+    {
+      "name": "workloada",
+      "type": "fixed",
+      "threads": 1,
+      "rw":   "write",
+      "size": 4096,
+      "devices": [
+        {
+          "time": 120,
+          "name": "dev-a"
+        },
+        {
+          "time": 120,
+          "name": "dev-b"
+        },
+        {
+          "time": 120,
+          "name": "dev-c"
+        },
+        {
+          "time": 120,
+          "name": "dev-d"
+        }
+      ]
+    }
+  ]
+}

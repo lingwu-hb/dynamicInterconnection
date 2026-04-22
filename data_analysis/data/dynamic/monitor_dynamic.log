@@ -1,0 +1,542 @@
+[*] Performance test 启动完成，开始显示设备监控信息...
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 0.00 MB/s, Utilization: 0.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 0.00 MB/s, Utilization: 0.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 0.00 MB/s, Utilization: 0.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 467.33 MB/s, Utilization: 74.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 0.00 MB/s, Utilization: 0.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 466.38 MB/s, Utilization: 94.80%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 325.43 MB/s, Utilization: 95.20%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 506.51 MB/s, Utilization: 79.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 488.88 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 466.38 MB/s, Utilization: 94.80%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 325.43 MB/s, Utilization: 95.20%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 0.00 MB/s, Utilization: 0.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 488.88 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 157.21 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 534.69 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 0.00 MB/s, Utilization: 0.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 488.88 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 157.21 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 534.69 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 0.00 MB/s, Utilization: 0.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 490.50 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 157.04 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 528.79 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 0.00 MB/s, Utilization: 0.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 490.50 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 157.04 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 528.79 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 350.71 MB/s, Utilization: 10.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 423.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 158.05 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 529.30 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 719.73 MB/s, Utilization: 20.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 423.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 158.05 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 529.30 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 678.52 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 407.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 176.84 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 535.63 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 674.79 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 407.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 176.84 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 535.63 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 677.40 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 410.62 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.56 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 531.41 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 658.10 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 410.62 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.56 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 531.41 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 658.10 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 405.62 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 160.41 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 523.61 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 667.94 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 405.62 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 160.41 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 523.61 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 697.57 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 405.62 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.58 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 533.10 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 687.96 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 412.25 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.58 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 533.10 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 671.42 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 412.25 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 158.16 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 533.36 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 692.46 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 407.12 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 158.16 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 533.36 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 684.62 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 407.12 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 163.45 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 524.39 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 693.58 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 408.12 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 163.45 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 524.39 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 689.85 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 408.12 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 166.41 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 513.78 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 698.07 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 412.75 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 166.41 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 513.78 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 683.75 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 412.75 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 158.56 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 532.28 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 670.16 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 405.50 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 158.56 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 532.28 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 704.81 MB/s, Utilization: 20.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 405.50 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 162.16 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 534.26 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 700.93 MB/s, Utilization: 20.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 405.50 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 162.16 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 534.26 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 675.41 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 407.75 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 187.09 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 542.77 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 683.44 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 407.75 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 187.09 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 542.77 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 686.74 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 412.88 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 173.84 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 534.17 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 658.60 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 412.88 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 173.84 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 534.17 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 665.99 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 416.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 174.84 MB/s, Utilization: 100.40%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 536.34 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 655.49 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 416.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 174.84 MB/s, Utilization: 100.40%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 536.34 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 686.37 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 411.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 187.18 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 539.58 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 689.72 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 411.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 187.18 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 539.58 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 700.31 MB/s, Utilization: 20.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 411.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 187.45 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 541.73 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 717.74 MB/s, Utilization: 20.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 411.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 187.45 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 541.73 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 673.29 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 411.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 157.07 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 534.71 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 674.54 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 419.50 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 157.07 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 534.71 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 651.38 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 419.50 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 166.62 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 536.79 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 673.78 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 411.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 166.62 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 536.79 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 694.58 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 411.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 163.95 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 535.93 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 692.09 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 413.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 163.95 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 535.93 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 692.47 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 413.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 186.20 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 541.16 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 688.11 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 413.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 186.20 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 541.16 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 696.95 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 413.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 168.32 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 534.86 MB/s, Utilization: 100.40%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 679.27 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 412.88 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 168.32 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 534.86 MB/s, Utilization: 100.40%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 675.28 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 412.88 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.98 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 531.16 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 650.39 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 412.88 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.98 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 531.16 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 669.31 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 412.75 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.65 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 530.84 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 682.01 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 412.75 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.65 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 530.84 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 651.38 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 411.62 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.91 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 531.45 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 688.35 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 411.62 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.91 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 531.45 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 657.98 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 410.62 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.61 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 532.18 MB/s, Utilization: 100.40%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 699.68 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 410.62 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.61 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 532.18 MB/s, Utilization: 100.40%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 682.76 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 405.12 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.57 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 531.92 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 670.80 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 405.12 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.57 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 531.92 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 681.14 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 405.12 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.81 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 532.01 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 670.11 MB/s, Utilization: 18.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 407.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.81 MB/s, Utilization: 100.00%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 532.01 MB/s, Utilization: 100.00%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 671.92 MB/s, Utilization: 19.00%
+--------------------------------------------------
+Device /dev/sdc - Read Rate: 0.00 MB/s, Write Rate: 407.38 MB/s, Utilization: 100.00%
+
+Local Devices:
+Device /dev/sda - Read Rate: 0.00 MB/s, Write Rate: 156.81 MB/s, Utilization: 100.40%
+Device /dev/nvme0n1 - Read Rate: 0.00 MB/s, Write Rate: 533.09 MB/s, Utilization: 100.40%
+
+NOF Devices:
+Device NVMe1n1 - Read Rate: 0.00 MB/s, Write Rate: 663.95 MB/s, Utilization: 18.00%
+--------------------------------------------------
+[*] Performance test 结束，停止监控...

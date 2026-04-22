@@ -1,0 +1,47 @@
+#pragma once
+
+#include <atomic>
+#include <string>
+#include "device.h"
+#include "common/object.h"
+#include "config/device_config.h"
+
+struct DeviceInfo {
+  std::string model_number;
+  std::string serial_number;
+  std::string firmware_revision;
+  uint64_t total_capacity;
+};
+
+struct DiscoveredTarget {
+  std::string traddr;
+  std::string trsvcid;
+  std::string subsysnqn;
+  std::string transport;
+};
+
+class NoFDevice : public Device {
+public:
+  NoFDevice(const SingleDeviceConfig& config);
+  ~NoFDevice();
+
+  bool open() override;
+  void close() override;
+  bool do_io(Object* object) override;
+  bool is_connected() const;
+  bool get_device_info(DeviceInfo& info);
+  static std::string get_hostnqn();
+  
+  // 发现目标设备
+  static bool discover_targets(const std::string& traddr, 
+                             const std::string& trsvcid,
+                             const std::string& transport_type,
+                             std::vector<DiscoveredTarget>& targets);
+
+private:
+  std::string nvme_device_path; // 连接成功后得到的 /dev/nvmeXnY
+  int fabrics_fd;
+  bool connect_to_target();
+  bool submit_read(uint64_t lba, uint32_t block_count, void* buf);
+  bool submit_write(uint64_t lba, uint32_t block_count, void* buf);
+};

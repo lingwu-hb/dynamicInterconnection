@@ -1,0 +1,54 @@
+{
+  "workloads": [
+    {
+      "name": "workloada",
+      "type": "dynamic",
+      "threads": 1,
+      "rw":   "write",
+      "size": 4096,
+      "hotspot": false,
+      "priority":0,
+      "time": 300
+    },
+    {
+      "name": "workloadb",
+      "type": "dynamic",
+      "threads": 1,
+      "rw":   "write",
+      "size": 131072,
+      "hotspot": false,
+      "priority":0,
+      "time": 300
+    },
+    {
+      "name": "workloadc",
+      "type": "dynamic",
+      "threads": 1,
+      "rw":   "write",
+      "size": 4096,
+      "hotspot": true,
+      "priority":0,
+      "time": 300
+    },
+    {
+      "name": "workloadd",
+      "type": "dynamic",
+      "threads": 1,
+      "rw":   "write",
+      "size": 131072,
+      "hotspot": true,
+      "priority":0,
+      "time": 300
+    },
+    {
+      "name": "workloade",
+      "type": "dynamic",
+      "threads": 1,
+      "rw":   "write",
+      "size": 4096,
+      "hotspot": false,
+      "priority":1,
+      "time": 300
+    }
+  ]
+}

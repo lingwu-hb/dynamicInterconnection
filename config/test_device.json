@@ -1,0 +1,16 @@
+{
+  "devices" : [
+    {
+      "name": "dev-a",
+      "type": "local",
+      "size": 107374182400,
+      "path": "/dev/nvme1n1"
+    },
+    {
+      "name": "dev-b",
+      "type": "local",
+      "size": 107374182400,
+      "path": "/dev/nvme2n1"
+    }
+  ]
+}

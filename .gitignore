@@ -1,0 +1,6 @@
+.idea
+.clangd
+!.gitignore
+**/.DS_Store
+.vscode
+build

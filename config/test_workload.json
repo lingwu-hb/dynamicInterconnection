@@ -1,0 +1,21 @@
+{
+  "workloads": [
+    {
+      "name": "test workload",
+      "type": "fixed",
+      "threads": 1,
+      "rw":   "write",
+      "size": 4096,
+      "devices": [
+        {
+          "time": 5,
+          "name": "dev-a"
+        },
+        {
+          "time": 5,
+          "name": "dev-b"
+        }
+      ]
+    }
+  ]
+}
