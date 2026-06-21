@@ -1,6 +1,5 @@
 #include "rpc_device.h"
 #include "device_test.pb.h"
-#include <brpc/socket_mode.h>
 
 using device_test::TestRequest;
 using device_test::TestReply;
@@ -13,7 +12,7 @@ bool RPCDevice::open()
 {
   // 创建 brpc Channel
   brpc::ChannelOptions options;
-  options.socket_mode = device_config.use_rdma ? brpc::SOCKET_MODE_RDMA : brpc::SOCKET_MODE_TCP;
+  options.use_rdma = device_config.use_rdma;
   options.protocol = "baidu_std";
   options.connection_type = "single";
   options.timeout_ms = 2000;
@@ -46,7 +45,7 @@ void RPCDevice::close()
 bool RPCDevice::do_io(Object* object)
 {
   off_t offset = cur_lba.fetch_add(object->size);
-  if (offset > device_config.size) {
+  if (static_cast<uint64_t>(offset) > device_config.size) {
     offset = 0;
     cur_lba = 0;
   }

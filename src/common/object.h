@@ -1,7 +1,8 @@
 #pragma once
 
 #include <cstdint>
-#include <cstddef> 
+#include <cstddef>
+#include <string> 
 
 enum class OpCode {
   Write = 0,

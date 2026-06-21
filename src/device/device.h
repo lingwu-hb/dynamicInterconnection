@@ -6,6 +6,7 @@
 #include "config/device_config.h"
 #include "common/object.h"
 
+// 设备的抽象基类
 class Device {
 public:
   SingleDeviceConfig device_config;

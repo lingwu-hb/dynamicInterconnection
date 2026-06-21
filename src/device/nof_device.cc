@@ -81,7 +81,7 @@ void NoFDevice::join_env_thread()
 bool NoFDevice::do_io(Object* object)
 {
   off_t offset = cur_lba.fetch_add(object->size);
-  if (offset > device_config.size) {
+  if (static_cast<uint64_t>(offset) > device_config.size) {
     offset = 0;
     cur_lba = 0;
   }
@@ -248,7 +248,7 @@ void NoFDevice::attach_controller(NoFConn* conn)
     conn->qpairs_.push_back(qpair);
   }
 
-  if (conn->qpairs_.size() != alloc_qpair_num) {
+  if (conn->qpairs_.size() != static_cast<size_t>(alloc_qpair_num)) {
     std::cerr << "failed to connect " << std::endl;
     for (auto qpair : conn->qpairs_) {
       spdk_nvme_ctrlr_free_io_qpair(qpair);

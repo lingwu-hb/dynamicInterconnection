@@ -1,4 +1,0 @@
-#pragma once
-
-#define SPDK_VERSION_NUM 0x99999999
-#define SPDK_VERSION_GIT H4SH_N0T_D3PL0Y3D

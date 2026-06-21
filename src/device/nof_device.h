@@ -12,6 +12,7 @@
 #include <deque>
 #include <thread>
 #include <mutex> /* only used in initialization */
+#include <condition_variable>
 #include <future>
 #include <functional>
 #include <chrono>

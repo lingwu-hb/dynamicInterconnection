@@ -97,7 +97,7 @@ void RunServer()
   }
   std::string server_addr = FLAGS_server_address;
   brpc::ServerOptions options;
-  options.socket_mode = FLAGS_use_rdma ? brpc::SOCKET_MODE_RDMA : brpc::SOCKET_MODE_TCP;
+  options.use_rdma = FLAGS_use_rdma;
   butil::EndPoint point;
   parse_point(server_addr, point);
 

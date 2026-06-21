@@ -1,0 +1,13 @@
+{
+  "devices" : [
+    {
+      "name": "dev-test",
+      "type": "local",
+      "size": 10737418240,
+      "path": "/dev/loop0",
+      "safety_check_enabled": true,
+      "safety_offset": 2097152,
+      "dry_run": false
+    }
+  ]
+}
